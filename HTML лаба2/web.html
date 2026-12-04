@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TOYOU — Jewelry</title>
+  <link rel="stylesheet" href="web.css">
+</head>
+<body>
+
+  <!-- Header -->
+<header class="header">
+  <div class="header__top">
+    <div class="header__logo">
+      <h1>
+        <span class="logo-desktop">TOYOU</span>
+        <span class="logo-mobile">T</span>
+      </h1>
+    </div>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="burger" aria-label="Відкрити меню">
+      <span></span>
+    </label>
+  </div>
+  <nav class="header__nav">
+    <ul>
+      <li><a href="#catalogue" class="nav-btn">Catalogue</a></li>
+      <li><a href="#sales" class="nav-btn">Sales</a></li>
+      <li><a href="#about" class="nav-btn">About us</a></li>
+      <li><a href="#contacts" class="nav-btn">Contacts</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Перший екран Hero -->
+<section class="hero promo">
+  <div class="hero__container container">
+    <h2 class="hero__title">
+      BE FREE<br>
+      BE <span class="highlight">HARSH</span><br>
+      BE STRONG
+    </h2>
+    <a class="hero__button btn" href="#catalogue">Look now !</a>
+  </div>
+</section>
+
+<!-- Секція з фоновим відео -->
+<section class="hero-video">
+    <video class="hero-video__media" 
+           src="video/web_video.mp4" 
+           poster="img/wed_screenshot.png" 
+           autoplay muted loop playsinline 
+           ></video>
+
+    <div class="container hero-video__inner">
+        <h2 class="hero-video__title">HANDMADE PROCESS</h2>
+        <p class="hero-video__text">Дивіться, як створюється кожна прикраса</p>
+        <a class="btn" href="#catalogue">Обрати прикрасу</a>
+    </div>
+</section>
+
+    <!-- Catalogue -->
+    <section class="products" id="catalogue">
+  <div class="container">
+    <div class="cards">
+
+      <article class="card">
+        <img class="card__image" src="img/web_ph1.jpg" alt="Spine ring">
+        <div class="card__info">Spine ring 100 $</div>
+      </article>
+
+      <article class="card">
+       <img class="card__image" src="img/web_ph2.jpg" alt="Mixed bracelet">
+        <div class="card__info">Mixed bracelet 200 $</div>
+      </article>
+
+      <article class="card">
+        <img class="card__image" src="img/web_ph3.jpg" alt="Spine bracelet">
+        <div class="card__info">Spine bracelet 150 $</div>
+      </article>
+
+    </div>
+    
+    <button class="products__more-btn" type="button">SEE MORE &rarr;</button>
+  </div>
+</section>
+
+
+    <!-- Sales -->
+<section class="sales" id="sales">
+  <div class="sales__container container">
+    
+    <!-- Ліва частина -->
+    <div class="sales__left-content">
+      <!-- Зліва зверху -->
+      <div class="sales__top-text">
+        <h2 class="sales__title">GRUNGE BRACELET</h2>
+      </div>
+
+      <!-- Зліва знизу -->
+      <div class="sales__bottom-text">
+        <p class="sales__subdesc">SALES ARE COMING</p>
+      </div>
+    </div>
+
+    <!-- Справа посередині -->
+    <div class="sales__badge-right">
+      -30
+    </div>
+
+  </div>
+</section>
+
+    <!-- About Us -->
+<section class="about" id="about">
+  <div class="about__container container">
+    <div class="about__content">
+      <h2 class="about__title">ABOUT US :</h2>
+      <p class="about__text">
+        We create jewelry for those who are drawn to raw textures, dark aesthetics, and individuality. Our pieces combine grunge-inspired design with handmade details, turning imperfections into part of the style.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Секція Техніка та Відгуки (5-й слайд) -->
+<section class="technique-reviews">
+  <div class="technique-reviews__container container">
+    
+    <!-- Лівий блок: Техніка -->
+    <div class="technique">
+      <h2 class="technique__title">Technique we use :</h2>
+      <p class="technique__text">
+        Each piece is carefully handcrafted using traditional jewelry-making techniques. 
+        We work with metal, shaping, soldering, texturing, and polishing it by hand to create 
+        unique surfaces and details. Small imperfections are intentional — 
+        they make every piece feel authentic and one of a kind.
+      </p>
+    </div>
+
+    <!-- Правий блок: Відгуки та Кнопка -->
+    <div class="reviews-wrapper">
+      <div class="reviews-card">
+        <h3 class="reviews-card__title">Reviews :</h3>
+        <ul class="reviews-card__list">
+          <li class="reviews-card__item">
+            <span class="reviews-card__avatar"></span>
+            <span class="reviews-card__bubble">nice grunge jewelry</span>
+          </li>
+          <li class="reviews-card__item">
+            <span class="reviews-card__avatar"></span>
+            <span class="reviews-card__bubble">good service</span>
+          </li>
+          <li class="reviews-card__item">
+            <span class="reviews-card__avatar"></span>
+            <span class="reviews-card__bubble">interesting pieces</span>
+          </li>
+        </ul>
+      </div>
+
+      <button class="reviews-btn" type="button">Left a review . . .</button>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!--  ТАБЛИЦЯ  -->
+
+
+
+<div class="table-wrap"> <!--  вмикає горизонтальну прокрутку на вузьких екранах -->
+  <table class="price-table">
+    <caption>Всі матеріали (срібло 925 проби, інструменти та пакування) включені у вартість</caption>
+
+    <thead>
+      <tr>
+        <th scope="col">Формат майстер-класу</th> <!-- scope="col" вказує, що це заголовок усього стовпця, colspan="2" -->
+        <th scope="col">Тривалість</th>  
+        <th scope="col">Вартість</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <th scope="row">Груповий майстер-клас</th> <!-- scope="row" це заголовок конкретного рядка -->
+        <td>2.5 год</td>
+        <td>1 800 ₴</td>
+      </tr>
+      <tr>
+        <th scope="row">Майстер-клас для пар</th>
+        <td>3 год</td>
+        <td>3 400 ₴</td>
+      </tr>
+      <tr>
+        <th scope="row">Персональний майстер-клас</th>
+        <td>3 год</td>
+        <td>2 600 ₴</td>
+      </tr>
+      <tr>
+        <th scope="row">Груповий майстер-клас</th> <!-- scope="row" це заголовок конкретного рядка -->
+        <td>2.5 год</td>
+        <td>1 800 ₴</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+<!--  ЦІНИ  -->
+
+
+
+<section class="pricing">
+  <div class="container">
+    <h2 class="pricing__title">Формати майстер-класів</h2>
+
+    <div class="pricing__grid">  <!-- Flex-сітка, яка розташовує картки в один ряд і вирівнює їх по висоті -->
+
+      <article class="plan">
+        <h3 class="plan__name">Груповий</h3>
+        <p class="plan__price">1 800 <span>₴</span></p> <!-- Тег <span> відділяє символ валюти, щоб зробити його меншим -->
+        <ul class="plan__list">
+          <li>Робота в мінігрупі до 4 осіб</li>
+          <li>Срібло 925 проби (до 5 г) у вартості</li>
+          <li>Тривалість 2.5 години</li>
+          <li>Фірмове подарункове пакування</li>
+        </ul>
+        <a class="btn btn--ghost plan__btn" href="#booking">Обрати</a> <!--форма кнопки (.btn), колір (.btn--ghost) і позиція в картці (.plan__btn) -->
+      </article>
+
+      <article class="plan plan--featured">  <!--виділяє головний тариф золотою рамкою -->
+        <span class="plan__badge">Найпопулярніший</span>
+        <h3 class="plan__name">Для пар</h3>
+        <p class="plan__price">3 400 <span>₴</span></p>
+        <ul class="plan__list">
+          <li>Приватна атмосфера лише для двох</li>
+          <li>Створення парних каблучок або кулонів</li>
+          <li>Гравіювання ініціалів чи дати всередині</li>
+          <li>Ігристе та фото на пам'ять</li>
+        </ul>
+        <a class="btn btn--accent plan__btn" href="#booking">Обрати</a>
+      </article>
+
+      <article class="plan">
+        <h3 class="plan__name">Персональний</h3>
+        <p class="plan__price">2 600 <span>₴</span></p>
+        <ul class="plan__list">
+          <li>Індивідуальний супровід майстра 1 на 1</li>
+          <li>Реалізація власного складного ескізу</li>
+          <li>Тривалість до 3.5 годин</li>
+          <li>Срібло 925 проби та каміння на вибір</li>
+        </ul>
+        <a class="btn btn--ghost plan__btn" href="#booking">Обрати</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!--  ФОРМА  -->
+
+
+
+<form class="form" id="booking" action="https://formspree.io/f/meagrjkv" method="post">
+  <!-- Тема листа на пошту -->
+  <input type="hidden" name="_subject" value="Новий запис на майстер-клас TOYOU">
+
+  <!-- Пастка для спам-ботів -->
+  <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"
+         style="position:absolute; left:-9999px">
+
+  <fieldset class="form__group">
+    <legend class="form__legend">Ваші контакти</legend>
+
+    <label class="form__label" for="name">Ім'я</label>
+    <input class="form__field" type="text" id="name" name="name"
+           placeholder="Віктор" required>
+
+    <label class="form__label" for="phone">Телефон</label>
+    <input class="form__field" type="tel" id="phone" name="phone"
+           placeholder="+380 __ ___ __ __" required>
+  </fieldset>
+
+  
+
+
+
+<!-- Пошта: на смартфоні з'явиться клавіатура з @ -->
+<label class="form__label" for="email">Пошта</label>
+<input class="form__field" type="email" id="email" name="email" required>
+
+<!-- Дата: браузер сам покаже календар -->
+<label class="form__label" for="date">Бажана дата</label>
+<input class="form__field" type="date" id="date" name="date">
+
+<!-- Список варіантів -->
+<label class="form__label" for="master">Майстер-клас</label>
+<select class="form__field" id="master" name="master">
+  <option value="group">Груповий</option>
+  <option value="for couple">Для пар</option>
+  <option value="personal">Персональний</option>
+</select>
+
+<!-- Один варіант із кількох -->
+<fieldset class="form__group">
+  <legend class="form__legend">Як з вами зв'язатися</legend>
+
+  <label class="form__check" for="call">
+  <input type="radio" id="call" name="contact" value="call" checked>
+  Подзвонити
+</label>
+
+<label class="form__label" for="chat">
+  <input type="radio" id="chat" name="contact" value="chat">
+  Написати в месенджер
+  </label>
+</fieldset>
+
+<!-- Згода: обов'язкова галочка -->
+<label class="form__check" for="agree">
+  <input type="checkbox" id="agree" name="agree" required>
+  Погоджуюсь на обробку даних
+</label>
+
+<!-- Довгий текст -->
+<label class="form__label" for="note">Коментар</label>
+<textarea class="form__field" id="note" name="note" rows="4"></textarea>
+
+<button class="btn form__submit" type="submit">Записатися</button>
+
+</form>
+
+
+  <!-- Підвал (Footer): Контакти та корисні посилання -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <ul class="footer__contacts">
+        <li>Location</li>
+        <li>Shipping info</li>
+        <li>Size guide</li>
+        <li>+380963472164</li>
+        <li>@toyou.jewelry</li>
+        <li>Privacy Policy</li>
+      </ul>
+    </div>
+  </footer>
+
+
+  
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
