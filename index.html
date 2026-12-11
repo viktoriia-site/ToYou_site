@@ -295,39 +295,39 @@
 <input class="form__field" type="date" id="date" name="date">
 
 <!-- Список варіантів -->
-<label class="form__label" for="master">Майстер-клас</label>
+<label class="form__label" for="master">Workshop</label>
 <select class="form__field" id="master" name="master">
-  <option value="group">Груповий</option>
-  <option value="for couple">Для пар</option>
-  <option value="personal">Персональний</option>
+  <option value="group">Group</option>
+  <option value="for couple">For couples</option>
+  <option value="personal">Individual</option>
 </select>
 
 <!-- Один варіант із кількох -->
 <fieldset class="form__group">
-  <legend class="form__legend">Як з вами зв'язатися</legend>
+  <legend class="form__legend">How should we contact you</legend>
 
   <label class="form__check" for="call">
   <input type="radio" id="call" name="contact" value="call" checked>
-  Подзвонити
+  Call
 </label>
 
 <label class="form__label" for="chat">
   <input type="radio" id="chat" name="contact" value="chat">
-  Написати в месенджер
+  Message via messenger
   </label>
 </fieldset>
 
 <!-- Згода: обов'язкова галочка -->
 <label class="form__check" for="agree">
   <input type="checkbox" id="agree" name="agree" required>
-  Погоджуюсь на обробку даних
+  I agree to data processing
 </label>
 
 <!-- Довгий текст -->
-<label class="form__label" for="note">Коментар</label>
+<label class="form__label" for="note">Comment</label>
 <textarea class="form__field" id="note" name="note" rows="4"></textarea>
 
-<button class="btn form__submit" type="submit">Записатися</button>
+<button class="btn form__submit" type="submit">Book now</button>
 
 </form>
 
