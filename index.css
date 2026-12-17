@@ -1196,6 +1196,6 @@ body {
 
 @media (hover: hover) {
   .hero__button.btn:hover {
-    transform: scale(1.05) !important;
+    transform: scale(1.1) !important;
   }
 }
